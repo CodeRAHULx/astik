@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run College Database App",
+      "request": "launch",
+      "mainClass": "com.college.dbms.CollegeDatabaseApp",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "DB_URL": "jdbc:mysql://localhost:3306/CollegeDB?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC",
+        "DB_USER": "root",
+        "DB_PASSWORD": "apna pass yaha dalna mysql ka "
+      }
+    }
+  ]
+}

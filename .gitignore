@@ -1,0 +1,14 @@
+*.class
+out/
+
+# IDE files
+.idea/
+*.iml
+
+# Local temp/agent folders
+.tmp/
+.agents/
+
+# OS files
+Thumbs.db
+.DS_Store
